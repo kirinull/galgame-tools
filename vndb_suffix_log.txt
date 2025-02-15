@@ -1,0 +1,30 @@
+Starting: 257 to process, 440 total
+Progress: 50/257, found 0
+Progress: 100/257, found 1
+Progress: 150/257, found 1
+Progress: 200/257, found 2
+Progress: 250/257, found 3
+
+DONE: 186/440 with suffix (3 new)
+
+Failed (254):
+  [Aino+Links]創作彼女の恋愛公式 {vv31136}
+  [AKABEiSOFT2]ぼくの一人戦争 {vv15797}
+  [AKABEiSOFT3]きゃらぶれーしょん {vv23242}
+  [AKABEiSOFT3]できない私が、くり返す {vv15166}
+  [AKABEiSOFT3]思影
+  [AKABEiSOFT3]生命的备份 {vv19513}
+  [AKABEiSOFT3]若能与你再次相见／苹果妹 {vv15166}
+  [AKABEiSOFT3]魔法星奏 {vv21455}
+  [ALcot Honey Comb]慕情之心今随君作伴 {vv15870}
+  [ALcot]cloverdays plus {vv13325}
+  [ALcot]幼なじみは大統領 FD {vv2622}
+  [ALcot]幼なじみは大統領 {vv2622}
+  [ALcot]慕情之心今随君作伴 ～THE RESPECTIVE HAPPINESS～ {vv17651}
+  [Alice Soft]ISLAND {vv334}
+  [Alice Soft]妻しぼり {vv887}
+  [Amagasa Higasa Jimusho]薇莎露的日记 {vv12869}
+  [Ammolite]妻色少女 {vv17897}
+  [Applique]黄昏的禁忌之药 {vv3938}
+  [Argonauts]同居女友 {vv22658}
+  [ASa Project]恋愛×ロワイアル まり＆汐音＆蒼 ミニアフターストーリー {vv30239}

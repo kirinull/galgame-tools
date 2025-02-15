@@ -1,0 +1,32 @@
+"""
+手动确认的 VNDB ID 映射（27/28，LUNA 未找到）
+"""
+MANUAL_VNDB_MAP = {
+    "[Whirlpool]NEKO-NIN exHeart 2": "v22282",
+    "[Whirlpool]NEKO-NIN exHeart +PLUS Saiha": "v22106",
+    "[Whirlpool]NEKO-NIN exHeart +PLUS Nachi": "v22105",
+    "[Whirlpool]NEKO-NIN exHeart": "v20433",
+    "[Ustrack]恋彼女": "v17516",
+    "[tone work's]星织梦未来": "v14265",
+    "[Tinkle Position]Hold Me Tight All Night, Onii-chan": "v22345",
+    "[SukeraSparo]The Expression Amrilato 恋语 Juliamo -amrilata lingvo-": "v21321",
+    "[SukeraSparo]Distant Memorajo": "v23230",
+    "[Succulent]mekutoki": "v41412",
+    "[Studio Ryokucha]夏彩恋歌": "v19713",
+    "[sprite]苍蓝彼端的四重奏 完备版": "v12849",
+    "[Sonora]我们是不能延期了": "v31740",
+    "[Sono Koi, Horyuu ni Tsuki,]这份恋情、暂时待定、 情人节小剧场Z": "v36558",
+    "[Sono Koi, Horyuu ni Tsuki,]这份恋情、迎来終焉。情人节小剧场X": "v49795",
+    "[Sono Koi, Horyuu ni Tsuki,]这份恋情、迎来終焉。": "v44249",
+    "[SAGA PLANETS]Hatsuyuki_Sakura 初雪樱": "v7302",
+    "[Regista]祝姬 V1.01": "v17863",
+    "[Qruppo]住在下体升级岛上的贫乳该如何是好？2": "v23741",
+    "[Qruppo]住在下体升级岛上的贫乳该如何是好？": "v22899",
+    "[Nekoday]ShinjukuSoumei": "v46553",
+    "[Navel]我们没有翅膀Ver3.1": "v1141",
+    "[MOONSTONE]妹天堂3": "v21766",
+    "[MOONSTONE]妹天堂2": "v11920",
+    "[MOONSTONE]妹天堂1": "v5295",
+    "[MONRA]霊縁": "v62138",
+    "[Madosoft]Wagamama High Spec OC": "v20524",
+}

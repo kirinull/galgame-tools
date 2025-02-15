@@ -1,0 +1,22 @@
+Starting...
+Games in zip: 393
+Proxy: http://127.0.0.1:7897
+  100/393 (69 found, 31 failed)
+  50/393 (36 found, 14 failed)
+  150/393 (97 found, 53 failed)
+  100/393 (67 found, 33 failed)
+  200/393 (129 found, 71 failed)
+  150/393 (96 found, 54 failed)
+  250/393 (171 found, 79 failed)
+  200/393 (131 found, 69 failed)
+  300/393 (204 found, 96 failed)
+  250/393 (169 found, 81 failed)
+  350/393 (224 found, 126 failed)
+  300/393 (172 found, 128 failed)
+
+Done: 244 found, 149 failed
+JSON saved to C:\Users\29267\Desktop\galgamedata\tmp_export
+  350/393 (189 found, 161 failed)
+
+Done: 215 found, 178 failed
+JSON saved to C:\Users\29267\Desktop\galgamedata\tmp_export

@@ -1,0 +1,7 @@
+Starting BGM enrichment for 393 games
+  50/393 (39 BGM found)
+  100/393 (64 BGM found)
+  150/393 (95 BGM found)
+  200/393 (126 BGM found)
+  250/393 (158 BGM found)
+  300/393 (187 BGM found)

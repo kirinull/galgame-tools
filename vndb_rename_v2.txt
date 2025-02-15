@@ -1,0 +1,77 @@
+VNDB verification results
+
+FAIL: ReLieF献给最亲爱的你
+FAIL: [ALcot]幼なじみは大統領 FD
+DUP: [ALcot]慕情之心今随君作伴 ～THE RESPECTIVE HAPPINESS～ (target exists)
+FAIL: [ASa Project]恋愛×ロワイアル恋爱×争夺战
+FAIL: [AUGUST]テーマファイル
+DUP: [AUGUST]大图书馆的牧羊人～放学后的最后时光～ (target exists)
+RENAME: [Azarashi Soft +1]うちの主は妖怪の常識を知らない
+      -> [Azarashi Soft+1]うちの主は妖怪の常識を知らない
+RENAME: [Azarashi Soft +1]ガルドマ-女子寮の管理人
+      -> [Azarashi Soft+1]ガルドマ-女子寮の管理人
+RENAME: [Azarashi Soft +1]ガルドマ-女子寮の管理人-After
+      -> [Azarashi Soft+1]ガルドマ-女子寮の管理人-After
+RENAME: [Azarashi Soft +1]我家大小姐不懂妖怪的常识
+      -> [Azarashi Soft+1]我家大小姐不懂妖怪的常识
+FAIL: [Azarashi Soft+1]密语-Silver Snow Sister-／爱语-银雪姐妹-Silver Snow Sister-／アイコトバ -Silver Snow Sister-
+DUP: [Azarashi Soft]甜蜜女友2 ～Perfect Edition～(无码) (target exists)
+FAIL: [CRYSTALiA]1絆きらめく恋いろは
+FAIL: [CRYSTALiA]2白刃闪耀的恋之旋律
+FAIL: [CRYSTALiA]3与旭同在~来自盛夏的某日
+FAIL: [CRYSTALiA]3与红叶同在~来自盛夏的某日
+FAIL: [CRYSTALiA]3红月摇曳的恋之星火
+FAIL: [CRYSTALiA]4刹那にかける恋はなび
+FAIL: [CRYSTALiA]4刹那にかける恋はなびSS 撫子とワンルーム
+FAIL: [CRYSTALiA][白井木汉化组]刹那绽放的恋之花火
+FAIL: [CRYSTALiA]かけはな 刹那にかける恋はなびSS 小鞠とワンルーム
+FAIL: [CRYSTALiA]かけはな 刹那にかける恋はなびSS 撫子とワンルーム
+FAIL: [CRYSTALiA]予約特典冊子PDF
+FAIL: [CRYSTALiA]次元错位恋人!!_ai_Claude-4.6-opus-花咲夜机翻组
+FAIL: [CRYSTALiA]特典ドラマ、添い寝音声コンテンツ
+FAIL: [CUBE]Amazon特典「ミニドラマCD キリの甘々グーパン膝枕」
+FAIL: [CUBE]Lip lipples(唇心絮语)
+FAIL: [Cabbage Soft]jeweha_CHS_1.0
+FAIL: [Cabbage Soft]プリリッコ
+FAIL: [Campus]【PC】冬日的谎言 フユウソ -Snow World End-
+FAIL: [Campus]【PC】四季谎言 フルウソ -Complete Four Seasons-
+FAIL: [Campus]【PC】夏天的谎言 ナツウソ -Ahead of the reminiscence-
+FAIL: [Campus]【PC】春天的谎言 ハルウソ -Passing Memories-
+FAIL: [Campus]【PC】秋天的谎言 アキウソ -The only neat thing to do-
+DUP: [Casket]妖怪烟柳巷～读心鬼的性转奇谈～ (target exists)
+FAIL: [Check&Stripe]俺たちが死んだ夏、天使のいた三日間。 Ver.1.03
+FAIL: [Cinamon Games]BGIcbgconverter
+FAIL: [Cinamon Games]BGIinsert_UTF8
+FAIL: [Citrus]保健室的老师与哥特萝莉的校医
+FAIL: [Escu-de]PC[Escu-de]废村少女-番外-笼爱拾遗_红茶汉化组
+FAIL: [Escu-de]公主与欲望帝国_ai_gemini-3.1-pro-preview
+DUP: [Favorite]WhiteEternity (target exists)
+FAIL: [Favorite]五彩斑斓的世界 HD 4K重置版（いろとりどりのセカイ HD）
+FAIL: [Favorite]五彩斑斓的曙光 HD 4K重置版（いろとりどりのヒカリ HD）
+DUP: [Favorite]星空のメモリア Eternal Heart HD (target exists)
+DUP: [Favorite]星空のメモリアHD (target exists)
+DUP: [Favorite]樱花，萌放 (target exists)
+DUP: [Kotoba Asobi]戦国の黒百合~2ふたなり姫と敵国の姫君～ (target exists)
+DUP: [Kotoba Asobi]戦国の黒百合~3ふたなり姫と忍ぶ少女達～ (target exists)
+DUP: [Light]Dies Irae (target exists)
+DUP: [Light]Dies irae ～Amantes amentes～ (target exists)
+RENAME: [MONRA]Spiritual Bond_Data
+      -> [MONRA]Spiritual Bond
+DUP: [Noesis]少女の道草～放課後裏倶楽部～ (target exists)
+DUP: [Noesis]少女の道草～裏コミケ編～ (target exists)
+DUP: [Propeller]A Tithe in Blood (target exists)
+DUP: [SMEE]ラブピカルポッピー！ (target exists)
+DUP: [Shiritsu Sakuranbo Shougakkou]少女与世界与点心之剑 ～Route of NANA～ (target exists)
+DUP: [Shiritsu Sakuranbo Shougakkou]少女与世界与点心之剑　～ route of ICHIGO 1～ (target exists)
+DUP: [tone works]在月之彼岸邂逅~甜蜜的夏日彩虹~ (target exists)
+RENAME: [エスクード]废村少女 外传 ～娇络梦现～
+      -> [Escude]废村少女 外传
+RENAME: [エスクード]废村少女 ～妖异魅惑的笼之乡
+      -> [Escude]废村少女
+RENAME: [エスクード]廃村少女 番外 ～籠愛拾遺～
+      -> [Escude]廃村少女 番外
+RENAME: [エスクード]廃村少女［弐］ ～陰り誘う秘姫の匣～
+      -> [Escude]廃村少女［弐］
+DUP: 聖奴隷学園3 (target exists)
+RENAME: 魔法星奏.7z
+      -> [AKABEiSOFT3]魔法星奏

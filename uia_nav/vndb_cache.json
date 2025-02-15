@@ -1,0 +1,1812 @@
+{
+  "v10001": {
+    "title": "Furuiro Meikyuu Rondo ~HISTOIRE DE DESTIN~",
+    "alttitle": "古色迷宮輪舞曲  ～HISTOIRE DE DESTIN～",
+    "developer": "Yatagarasu"
+  },
+  "v10028": {
+    "title": "Irotoridori no Hikari",
+    "alttitle": "いろとりどりのヒカリ",
+    "developer": "FAVORITE"
+  },
+  "v102": {
+    "title": "Gekkou no Carnevale",
+    "alttitle": "月光のカルネヴァーレ",
+    "developer": "NITRO PLUS"
+  },
+  "v10354": {
+    "title": "Jukubo Miboujin Kazumi Musume no Kareshi ni Dakarete...",
+    "alttitle": "熟母未亡人かずみ 娘の彼氏に抱かれて…",
+    "developer": "U･Me SOFT"
+  },
+  "v10597": {
+    "title": "Natsuzora no Perseus",
+    "alttitle": "夏空のペルセウス",
+    "developer": "minori"
+  },
+  "v10804": {
+    "title": "Boku ga Tenshi ni Natta Wake",
+    "alttitle": "僕が天使になった理由",
+    "developer": "OVERDRIVE"
+  },
+  "v10833": {
+    "title": "BALDR SKY ZERO",
+    "alttitle": "",
+    "developer": "GIGA"
+  },
+  "v10957": {
+    "title": "Hapymaher",
+    "alttitle": "ハピメア",
+    "developer": "Purple software"
+  },
+  "v11110": {
+    "title": "Kimi e Okuru, Sora no Hana",
+    "alttitle": "キミへ贈る、ソラの花",
+    "developer": "Cabbit"
+  },
+  "v11196": {
+    "title": "Inaka de Shiyou! Kyoto Hen ~Boku to Imouto-tachi no Miko Biyori~",
+    "alttitle": "田舎でシよう！京都編～ボクと妹たちの巫女日和～",
+    "developer": "Clic-Clac"
+  },
+  "v11301": {
+    "title": "ALIA's CARNIVAL!",
+    "alttitle": "",
+    "developer": "NanaWind"
+  },
+  "v1141": {
+    "title": "Ore-tachi ni Tsubasa wa Nai",
+    "alttitle": "俺たちに翼はない",
+    "developer": "Navel"
+  },
+  "v1152": {
+    "title": "Memories Off",
+    "alttitle": "メモリーズオフ",
+    "developer": "KID"
+  },
+  "v1153": {
+    "title": "Memories Off 2nd",
+    "alttitle": "メモリーズオフ セカンド",
+    "developer": "KID"
+  },
+  "v1170": {
+    "title": "Omoide ni Kawaru Kimi ~Memories Off~",
+    "alttitle": "想い出にかわる君 ～メモリーズオフ～",
+    "developer": "KID"
+  },
+  "v1173": {
+    "title": "Memories Off ~Sorekara Again~",
+    "alttitle": "Memories Off ～それから again～",
+    "developer": "KID"
+  },
+  "v11845": {
+    "title": "Shoujo no Michikusa ~Houkago Ura Club~",
+    "alttitle": "少女の道草～放課後裏倶楽部～",
+    "developer": "Sage"
+  },
+  "v11858": {
+    "title": "NOeSIS02 -Uka-",
+    "alttitle": "NOeSIS02-羽化-",
+    "developer": "cutlass"
+  },
+  "v11899": {
+    "title": "Color of White",
+    "alttitle": "",
+    "developer": "Hyperiyon"
+  },
+  "v11920": {
+    "title": "Imouto Paradise! 2 ~Onii-chan to Gonin no Imouto no Mo~tto! Ecchi Shimakuri na Mainichi~",
+    "alttitle": "妹ぱらだいす！２～お兄ちゃんと5人の妹のも～っと！エッチしまくりな毎日～",
+    "developer": "MOONSTONE Cherry"
+  },
+  "v11955": {
+    "title": "Gleam Garden no Shoujo -witch in gleamgarden-",
+    "alttitle": "グリムガーデンの少女 -witch in gleamgarden-",
+    "developer": "COSMIC CUTE"
+  },
+  "v11956": {
+    "title": "Sengoku no Kuroyuri ~Futanari Hime to Reizoku no Shoujo~",
+    "alttitle": "戦国の黒百合～ふたなり姫と隷属の少女～",
+    "developer": "Kotoba Asobi"
+  },
+  "v12111": {
+    "title": "Tenshi no Oshigoto -Their Wishes Afterward-",
+    "alttitle": "天使のお仕事 -Their Wishes Afterward-",
+    "developer": "Itsumo no Tokoro"
+  },
+  "v12600": {
+    "title": "Daitoshokan no Hitsujikai ~Houkago Shippo Days~",
+    "alttitle": "大図書館の羊飼い ～放課後しっぽデイズ～",
+    "developer": "AUGUST"
+  },
+  "v12658": {
+    "title": "Minamijuujisei Renka",
+    "alttitle": "南十字星恋歌",
+    "developer": "Studio Ryokucha"
+  },
+  "v12849": {
+    "title": "Ao no Kanata no Four Rhythm",
+    "alttitle": "蒼の彼方のフォーリズム",
+    "developer": "sprite"
+  },
+  "v1286": {
+    "title": "eden* They were only two, on the planet.",
+    "alttitle": "",
+    "developer": "minori"
+  },
+  "v12869": {
+    "title": "Vizal no Nikki",
+    "alttitle": "ヴィザルの日記",
+    "developer": "Amagasa Higasa Jimusho"
+  },
+  "v12992": {
+    "title": "Amatarasu Riddle Star",
+    "alttitle": "あまたらすリドルスター",
+    "developer": "seal-QUALIA"
+  },
+  "v1306": {
+    "title": "BALDR SKY Dive1 \"Lost Memory\"",
+    "alttitle": "",
+    "developer": "Team Baldrhead"
+  },
+  "v1319": {
+    "title": "Shinju no Yakata",
+    "alttitle": "神樹の館",
+    "developer": "Meteor"
+  },
+  "v1322": {
+    "title": "Tenshin Ranman Lucky or Unlucky!?",
+    "alttitle": "天神乱漫 LUCKY or UNLUCKY!?",
+    "developer": "Yuzusoft"
+  },
+  "v1326": {
+    "title": "Memories Off #5 Encore",
+    "alttitle": "",
+    "developer": "KID"
+  },
+  "v13260": {
+    "title": "Imouto no Okage de Motesugite Yabai.",
+    "alttitle": "妹のおかげでモテすぎてヤバい。",
+    "developer": "Hulotte"
+  },
+  "v13296": {
+    "title": "Ore-tachi ga Shinda Natsu, Tenshi no Ita Mikkakan.",
+    "alttitle": "俺たちが死んだ夏、天使のいた三日間。",
+    "developer": "Check&Stripe"
+  },
+  "v1331": {
+    "title": "Memories Off After Rain",
+    "alttitle": "メモリーズオフ After Rain",
+    "developer": "KID"
+  },
+  "v13325": {
+    "title": "Clover Day's",
+    "alttitle": "",
+    "developer": "ALcot"
+  },
+  "v13353": {
+    "title": "Koisuru Shimai no Sextet",
+    "alttitle": "恋する姉妹の六重奏",
+    "developer": "PeasSoft"
+  },
+  "v13711": {
+    "title": "Hikoukigumo no Mukougawa",
+    "alttitle": "ひこうき雲の向こう側",
+    "developer": "FLAT"
+  },
+  "v1375": {
+    "title": "Tayutama -It's Happy Days-",
+    "alttitle": "タユタマ -It's happy days-",
+    "developer": "Lump of Sugar"
+  },
+  "v14143": {
+    "title": "NOeSIS -Utau Kage no Gikyoku-",
+    "alttitle": "NOeSIS 歌う影の戯曲",
+    "developer": "cutlass"
+  },
+  "v14265": {
+    "title": "Hoshi Ori Yume Mirai",
+    "alttitle": "星織ユメミライ",
+    "developer": "tone work's"
+  },
+  "v14267": {
+    "title": "FLOWERS -Le volume sur printemps-",
+    "alttitle": "",
+    "developer": "Innocent Grey"
+  },
+  "v1474": {
+    "title": "Hoshizora no Memoria -Wish Upon a Shooting Star-",
+    "alttitle": "星空のメモリア-Wish upon a shooting star-",
+    "developer": "FAVORITE"
+  },
+  "v14887": {
+    "title": "PRIMAL×HEARTS",
+    "alttitle": "",
+    "developer": "Marmalade"
+  },
+  "v15166": {
+    "title": "Dekinai Watashi ga, Kurikaesu.",
+    "alttitle": "できない私が、くり返す。",
+    "developer": "AKABEiSOFT3"
+  },
+  "v15393": {
+    "title": "Koi Suru Kanojo no Bukiyou na Butai",
+    "alttitle": "恋する彼女の不器用な舞台",
+    "developer": "CUBE"
+  },
+  "v15395": {
+    "title": "FLOWERS -Le volume sur été-",
+    "alttitle": "",
+    "developer": "Innocent Grey"
+  },
+  "v1541": {
+    "title": "Furifure",
+    "alttitle": "フリフレ",
+    "developer": "Noesis"
+  },
+  "v15602": {
+    "title": "Fureraba ~Friend to Lover~ Mini Fandisk",
+    "alttitle": "フレラバ 〜Friend to Lover〜 ミニファンディスク",
+    "developer": "SMEE"
+  },
+  "v15637": {
+    "title": "Soreyori no Prologue",
+    "alttitle": "ソレヨリノ前奏詩",
+    "developer": "minori"
+  },
+  "v15679": {
+    "title": "Amakano",
+    "alttitle": "アマカノ",
+    "developer": "Azarashi Soft"
+  },
+  "v15697": {
+    "title": "Tsukiyo no Mura",
+    "alttitle": "憑夜ノ村",
+    "developer": "Astronauts: Comet"
+  },
+  "v15708": {
+    "title": "Sen no Hatou, Tsukisome no Kouki",
+    "alttitle": "千の刃濤、桃花染の皇姫",
+    "developer": "AUGUST"
+  },
+  "v15727": {
+    "title": "Hanahime * Absolute!",
+    "alttitle": "ハナヒメ＊アブソリュート！",
+    "developer": "mirai"
+  },
+  "v15797": {
+    "title": "Boku no Hitori Sensou",
+    "alttitle": "ぼくの一人戦争",
+    "developer": "AKABEiSOFT2"
+  },
+  "v15870": {
+    "title": "Kimi no Tonari de Koishiteru!",
+    "alttitle": "キミのとなりで恋してる！",
+    "developer": "ALcot Honey Comb"
+  },
+  "v16044": {
+    "title": "Sanoba Witch",
+    "alttitle": "サノバウィッチ",
+    "developer": "Yuzusoft"
+  },
+  "v16070": {
+    "title": "Hanasaki Work Spring!",
+    "alttitle": "花咲ワークスプリング！",
+    "developer": "SAGA PLANETS"
+  },
+  "v16080": {
+    "title": "Yuri Shoujo Satsuei Play ~Ore Sen'you no Image Video~",
+    "alttitle": "百合少女撮影プレイ ～オレ専用のイメージビデオ～",
+    "developer": "Goku-Fero"
+  },
+  "v16150": {
+    "title": "Kanojo no Seiiki",
+    "alttitle": "彼女のセイイキ",
+    "developer": "feng"
+  },
+  "v16208": {
+    "title": "Chrono Clock",
+    "alttitle": "クロノクロック",
+    "developer": "Purple software"
+  },
+  "v16342": {
+    "title": "11gatsu no Arcadia",
+    "alttitle": "11月のアルカディア",
+    "developer": "LevoL"
+  },
+  "v16493": {
+    "title": "WHITE ALBUM2 Mini After Story",
+    "alttitle": "WHITE ALBUM2 ミニアフターストーリー",
+    "developer": "Leaf"
+  },
+  "v16510": {
+    "title": "Harmonia",
+    "alttitle": "Harmonia -ハルモニア-",
+    "developer": "Key"
+  },
+  "v16658": {
+    "title": "Hakoniwa no Gakuen",
+    "alttitle": "箱庭の学園",
+    "developer": "Mujintou"
+  },
+  "v16721": {
+    "title": "Mahou Shoujo no Ani ~Heta na Uso to Furyou Shounen~",
+    "alttitle": "魔法少女の兄 ～下手な嘘と不良少年～",
+    "developer": "Mink EGO"
+  },
+  "v16756": {
+    "title": "Osanasugiru Osanazuma",
+    "alttitle": "幼すぎる幼妻",
+    "developer": "Peaky"
+  },
+  "v16845": {
+    "title": "Imouto no Seiiki",
+    "alttitle": "妹のセイイキ",
+    "developer": "feng"
+  },
+  "v17388": {
+    "title": "Tayutama 2 -you're the only one-",
+    "alttitle": "タユタマ 2 -you're the only one-",
+    "developer": "Lump of Sugar"
+  },
+  "v175": {
+    "title": "Canvas ~Sepia-iro no Motif~",
+    "alttitle": "Canvas ～セピア色のモチーフ～",
+    "developer": "Cocktail Soft"
+  },
+  "v17516": {
+    "title": "Koi x Shin Ai Kanojo",
+    "alttitle": "恋×シンアイ彼女",
+    "developer": "Us:track"
+  },
+  "v1755": {
+    "title": "Natsuyume Nagisa",
+    "alttitle": "ナツユメナギサ",
+    "developer": "SAGA PLANETS"
+  },
+  "v17651": {
+    "title": "Kimi no Tonari de Koishiteru! ~The Respective Happiness~",
+    "alttitle": "キミのとなりで恋してる！ 〜 The Respective Happiness 〜",
+    "developer": "ALcot Honey Comb"
+  },
+  "v17691": {
+    "title": "Imouto NEET Kousei Choukyou",
+    "alttitle": "妹ニート更正調教",
+    "developer": "Peaky"
+  },
+  "v17790": {
+    "title": "Yome Sagashi ga Hakadorisugite Yabai.",
+    "alttitle": "嫁探しが捗りすぎてヤバい。",
+    "developer": "Hulotte"
+  },
+  "v17825": {
+    "title": "Kyuuketsuki no Libra",
+    "alttitle": "吸血姫のリブラ",
+    "developer": "Onomatope*"
+  },
+  "v17827": {
+    "title": "Hitotsu Yane no, Tsubasa no Shita de",
+    "alttitle": "ひとつ屋根の、ツバサの下で",
+    "developer": "Harmorise"
+  },
+  "v17843": {
+    "title": "Amakano ~Second Season~",
+    "alttitle": "アマカノ～Second Season～",
+    "developer": "Azarashi Soft"
+  },
+  "v17863": {
+    "title": "Iwaihime",
+    "alttitle": "祝姫",
+    "developer": "Regista"
+  },
+  "v17872": {
+    "title": "Tsumi no Hikari Rendezvous",
+    "alttitle": "罪ノ光ランデヴー",
+    "developer": "minori"
+  },
+  "v17897": {
+    "title": "Tsumairo Shoujo ~Fuufu Seikatsu, Hajimemasu~",
+    "alttitle": "妻色少女 ～ふうふせいかつ、始めます～",
+    "developer": "Ammolite"
+  },
+  "v18148": {
+    "title": "Nora to Oujo to Noraneko Heart",
+    "alttitle": "ノラと皇女と野良猫ハート",
+    "developer": "HARUKAZE"
+  },
+  "v18149": {
+    "title": "Otome * Domain",
+    "alttitle": "オトメ＊ドメイン",
+    "developer": "Palette Qualia"
+  },
+  "v18152": {
+    "title": "FLOWERS -Le volume sur automne-",
+    "alttitle": "",
+    "developer": "Innocent Grey"
+  },
+  "v18273": {
+    "title": "Namaiki Junjou Furyou Shoujo",
+    "alttitle": "なまいき純情不良少女",
+    "developer": "Peaky"
+  },
+  "v18387": {
+    "title": "Japanese School Life",
+    "alttitle": "",
+    "developer": "code:jp"
+  },
+  "v18464": {
+    "title": "Parameter Remocon",
+    "alttitle": "パラメータ・リモコン",
+    "developer": "SEACOXX"
+  },
+  "v18670": {
+    "title": "Natsuiro Kokoro Log",
+    "alttitle": "ナツイロココロログ",
+    "developer": "Hearts"
+  },
+  "v18783": {
+    "title": "BALDR HEART",
+    "alttitle": "",
+    "developer": "Team Baldrhead"
+  },
+  "v18852": {
+    "title": "Amatsutsumi",
+    "alttitle": "アマツツミ",
+    "developer": "Purple software"
+  },
+  "v18875": {
+    "title": "Low Spec!? ~Ore to Toshishita Kanojo to Seikyouiku!~",
+    "alttitle": "Lowすぺっく!?～オレと年下妹（カノジョ）とせいきょーいく！～",
+    "developer": "HAMHAM-SOFT"
+  },
+  "v18915": {
+    "title": "Issho ni Ikimashou Ikimashou Ikimashou",
+    "alttitle": "一緒に行きましょう逝きましょう生きましょう",
+    "developer": "Water Phoenix"
+  },
+  "v19073": {
+    "title": "Senren * Banka",
+    "alttitle": "千恋＊万花",
+    "developer": "Yuzusoft"
+  },
+  "v19109": {
+    "title": "Neko No Yume",
+    "alttitle": "",
+    "developer": "Jafasoft"
+  },
+  "v19302": {
+    "title": "Gakkou no Seiiki",
+    "alttitle": "学校のセイイキ",
+    "developer": "feng"
+  },
+  "v19441": {
+    "title": "Plastic Memories",
+    "alttitle": "プラスティック・メモリーズ",
+    "developer": "MAGES."
+  },
+  "v1949": {
+    "title": "Memories Off 6: Next Relation",
+    "alttitle": "メモリーズオフ6 Next Relation",
+    "developer": "MAGES."
+  },
+  "v19493": {
+    "title": "Kenka ga Tsuyokute Cool de Tsuyoki no Furyou Kanojo ga Yowai Boku o Kabatte Kegasaremasu",
+    "alttitle": "ケンカが強くてクールで強気の不良彼女が弱い僕を庇って汚されます",
+    "developer": "Abalone Kiss Core"
+  },
+  "v195": {
+    "title": "Otome wa Boku ni Koishiteru",
+    "alttitle": "処女はお姉さまに恋してる",
+    "developer": "Caramel BOX"
+  },
+  "v19513": {
+    "title": "Inochi no Spare",
+    "alttitle": "生命のスペア",
+    "developer": "AKABEiSOFT3"
+  },
+  "v19545": {
+    "title": "FLOWERS -Le volume sur hiver-",
+    "alttitle": "",
+    "developer": "Innocent Grey"
+  },
+  "v19644": {
+    "title": "Trinoline",
+    "alttitle": "トリノライン",
+    "developer": "minori"
+  },
+  "v19658": {
+    "title": "Karenai Sekai to Owaru Hana",
+    "alttitle": "枯れない世界と終わる花",
+    "developer": "Sweet & Tea"
+  },
+  "v19659": {
+    "title": "Hoshizora Tea Party",
+    "alttitle": "星空TeaParty",
+    "developer": "SkyFish poco"
+  },
+  "v19686": {
+    "title": "Yomegami: My Sweet Goddess!",
+    "alttitle": "よめがみ My Sweet Goddess!",
+    "developer": "ALcot"
+  },
+  "v19713": {
+    "title": "Natsuiro Koi Uta",
+    "alttitle": "夏彩恋唄",
+    "developer": "Studio Ryokucha"
+  },
+  "v19763": {
+    "title": "Natsu Ecchi ~Mei to Inaka no Natsuyasumi~",
+    "alttitle": "なつえっち ～めいといなかのなつやすみ～",
+    "developer": "Fairytale"
+  },
+  "v19841": {
+    "title": "Nora to Oujo to Noraneko Heart 2",
+    "alttitle": "ノラと皇女と野良猫ハート2",
+    "developer": "HARUKAZE"
+  },
+  "v19911": {
+    "title": "Kyojin-tachi ZERO -prologue-",
+    "alttitle": "去人たちZERO -prologue-",
+    "developer": "K2Cee"
+  },
+  "v19996": {
+    "title": "Hoshi Furu Yoru no Farnese",
+    "alttitle": "星降る夜のファルネーゼ",
+    "developer": "Miti"
+  },
+  "v20002": {
+    "title": "Kimi no Hitomi ni Hit Me",
+    "alttitle": "キミの瞳にヒットミー",
+    "developer": "GIGA"
+  },
+  "v20073": {
+    "title": "Osanasugiru Katei Kyoushi",
+    "alttitle": "幼すぎる家庭教師",
+    "developer": "Peaky"
+  },
+  "v2016": {
+    "title": "Soukou Akki Muramasa",
+    "alttitle": "装甲悪鬼村正",
+    "developer": "NITRO PLUS"
+  },
+  "v20418": {
+    "title": "Amayui Castle Meister",
+    "alttitle": "天結いキャッスルマイスター",
+    "developer": "Eushully"
+  },
+  "v20431": {
+    "title": "Sakura no Toki -Sakura no Mori no Shita o Ayumu-",
+    "alttitle": "サクラノ刻－櫻の森の下を歩む－",
+    "developer": "Makura"
+  },
+  "v20433": {
+    "title": "Neko-nin exHeart",
+    "alttitle": "猫忍えくすはーと",
+    "developer": "Whirlpool"
+  },
+  "v20488": {
+    "title": "Imouto ga Ji ni Natta no de Zayaku o Irete Yatta Ken",
+    "alttitle": "妹が痔になったので座薬を入れてやった件",
+    "developer": "Lyricbox"
+  },
+  "v20521": {
+    "title": "Natsuiro Ramune",
+    "alttitle": "夏色ラムネ",
+    "developer": "Carol Works"
+  },
+  "v20524": {
+    "title": "Wagamama High Spec OC",
+    "alttitle": "ワガママハイスペック OC",
+    "developer": "Madosoft"
+  },
+  "v20622": {
+    "title": "Ouchi ni Kaeru made ga Mashimaro Desu",
+    "alttitle": "お家に帰るまでがましまろです",
+    "developer": "Marmalade"
+  },
+  "v20860": {
+    "title": "Hikari no Umi no Apeiria",
+    "alttitle": "景の海のアペイリア",
+    "developer": "SILKY'S PLUS DOLCE"
+  },
+  "v20975": {
+    "title": "Hatsujou Sprinkle",
+    "alttitle": "初情スプリンクル",
+    "developer": "Whirlpool"
+  },
+  "v21073": {
+    "title": "Yami to Hikari no Sanctuary",
+    "alttitle": "ヤミと祝祭のサンクチュアリ",
+    "developer": "Azarashi Soft Zero"
+  },
+  "v21161": {
+    "title": "Fuyu Uso -Snow World End-",
+    "alttitle": "フユウソ -Snow World End-",
+    "developer": "Campus"
+  },
+  "v21283": {
+    "title": "Boukoku no Senki ~Tekijin Toppa! Hatsujou Futanari Shireikan~",
+    "alttitle": "亡国の戦姫～敵陣突破！発情ふたなり司令官～",
+    "developer": "Peaky"
+  },
+  "v21321": {
+    "title": "Kotonoha Amrilato",
+    "alttitle": "ことのはアムリラート",
+    "developer": "SukeraSparo"
+  },
+  "v21428": {
+    "title": "Toumei Ningen - Iregui Chuuzou",
+    "alttitle": "透明人間 挿れ喰い仲三",
+    "developer": "Mink EGO"
+  },
+  "v21455": {
+    "title": "Maho x Roba -Witches Spiritual Home-",
+    "alttitle": "まほ×ろば -Witches spiritual home-",
+    "developer": "AKABEiSOFT3"
+  },
+  "v21465": {
+    "title": "Kizuna Kirameku Koi Iroha",
+    "alttitle": "絆きらめく恋いろは",
+    "developer": "CRYSTALiA"
+  },
+  "v21552": {
+    "title": "Making * Lovers",
+    "alttitle": "Making＊Lovers",
+    "developer": "SMEE"
+  },
+  "v21620": {
+    "title": "Nemurenu Hitsuji to Kodoku na Ookami -A Tale of Love, and Cutthroat-",
+    "alttitle": "眠れぬ羊と孤独な狼－A Tale of Love, and Cutthroat－",
+    "developer": "CLOCKUP"
+  },
+  "v21667": {
+    "title": "Minikui Mojika no Ko",
+    "alttitle": "みにくいモジカの子",
+    "developer": "NITRO PLUS"
+  },
+  "v21766": {
+    "title": "Imouto Paradise! 3 ~Onii-chan to Gonin no Imouto no Sugo~ku! Ecchi Shimakuri na Mainichi~",
+    "alttitle": "妹ぱらだいす！３～お兄ちゃんと5人の妹のすご～く！エッチしまくりな毎日～",
+    "developer": "MOONSTONE Cherry"
+  },
+  "v21857": {
+    "title": "Hikari no Umi no Apeiria ~Casablanca no Kishi~",
+    "alttitle": "景の海のアペイリア ～カサブランカの騎士～",
+    "developer": "SILKY'S PLUS DOLCE"
+  },
+  "v21920": {
+    "title": "Koneko Neko Neko",
+    "alttitle": "こねこねこねこ",
+    "developer": "SkyFish poco"
+  },
+  "v21961": {
+    "title": "Tajuu Ryoujoku",
+    "alttitle": "多重凌辱",
+    "developer": "My Hime"
+  },
+  "v22105": {
+    "title": "Neko-nin exHeart +Plus Nachi Hen",
+    "alttitle": "猫忍えくすはーと +PLUS なち編",
+    "developer": "Whirlpool"
+  },
+  "v22106": {
+    "title": "Neko-nin exHeart +Plus Saiha Hen",
+    "alttitle": "猫忍えくすはーと +PLUS 彩羽編",
+    "developer": "Whirlpool"
+  },
+  "v22137": {
+    "title": "Kimi to Tsunagaru Koi Flag",
+    "alttitle": "君とつながる恋フラグ",
+    "developer": "Mirage Soft"
+  },
+  "v22152": {
+    "title": "Koi Suru Kokoro to Mahou no Kotoba",
+    "alttitle": "恋するココロと魔法のコトバ",
+    "developer": "Hearts"
+  },
+  "v22230": {
+    "title": "RIDDLE JOKER",
+    "alttitle": "",
+    "developer": "Yuzusoft"
+  },
+  "v22282": {
+    "title": "Neko-nin exHeart 2",
+    "alttitle": "猫忍えくすはーと2",
+    "developer": "Whirlpool"
+  },
+  "v22313": {
+    "title": "Sakura, Moyu. -as the Night's, Reincarnation-",
+    "alttitle": "さくら、もゆ。-as the Night's, Reincarnation-",
+    "developer": "FAVORITE"
+  },
+  "v22345": {
+    "title": "Onii-chan, Asa made Zutto Gyutte Shite!",
+    "alttitle": "お兄ちゃん、朝までずっとギュッてして！",
+    "developer": "Tinkle Position"
+  },
+  "v22603": {
+    "title": "Mirai Radio to Jinkou-bato",
+    "alttitle": "未来ラジオと人工鳩",
+    "developer": "Laplacian"
+  },
+  "v22636": {
+    "title": "Erewhon",
+    "alttitle": "",
+    "developer": "CLOCKUP"
+  },
+  "v22658": {
+    "title": "Uchi no Kanojo",
+    "alttitle": "家の彼女",
+    "developer": "Argonauts"
+  },
+  "v22891": {
+    "title": "Do M Imouto Onedari Kojin Lesson ~Watashi no SEX Katei Kyoushi Onii-chan~",
+    "alttitle": "ドM妹おねだり個人レッスン～私のSEX家庭教師お兄ちゃん～",
+    "developer": "Courreges Ace"
+  },
+  "v22899": {
+    "title": "Nukige Mitai na Shima ni Sunderu Watashi wa Dou Surya Ii Desu ka?",
+    "alttitle": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？",
+    "developer": "Qruppo"
+  },
+  "v23201": {
+    "title": "Ero Imo Hurricane! ~Idol no Imouto ga Erokute Erokute Ore no Risei ni Arashi no Yokan!?~",
+    "alttitle": "エロいもハリケーン！　～アイドルの妹がエロくてエロくてオレの理性に嵐の予感！？～",
+    "developer": "milimili:AMUSE CRAFT EROTICA"
+  },
+  "v23230": {
+    "title": "Itsuka no Memorajxo ~Kotonoha Amrilato~",
+    "alttitle": "いつかのメモラージョ ～ことのはアムリラート～",
+    "developer": "SukeraSparo"
+  },
+  "v23242": {
+    "title": "CharaBration! ~Otome wa Koi shite Charabureru~",
+    "alttitle": "きゃらぶれーしょん！ ～乙女は恋してキャラぶれる～",
+    "developer": "AKABEiSOFT3"
+  },
+  "v23244": {
+    "title": "Sono Hana ga Saitara, Mata Boku wa Kimi ni Deau",
+    "alttitle": "その花が咲いたら、また僕は君に出逢う",
+    "developer": "Campus"
+  },
+  "v23258": {
+    "title": "Kiss & Crisis",
+    "alttitle": "",
+    "developer": "Pure More"
+  },
+  "v23288": {
+    "title": "Sorceress * Alive! ~the World's End Fallen Star~",
+    "alttitle": "ソーサレス＊アライヴ！～the World's End Fallen Star～",
+    "developer": "Fluorite"
+  },
+  "v23409": {
+    "title": "LOST:SMILE memories + promises",
+    "alttitle": "",
+    "developer": "LIFE0"
+  },
+  "v23448": {
+    "title": "Amazing Grace -What color is your attribute?-",
+    "alttitle": "アメイジング・グレイス -What color is your attribute?-",
+    "developer": "Cabbage Soft"
+  },
+  "v23458": {
+    "title": "Sono Hi no Kemono ni wa,",
+    "alttitle": "その日の獣には、",
+    "developer": "minori"
+  },
+  "v23501": {
+    "title": "Tamayura Mirai",
+    "alttitle": "タマユラミライ",
+    "developer": "Azurite"
+  },
+  "v236": {
+    "title": "WHITE ALBUM",
+    "alttitle": "",
+    "developer": "Leaf"
+  },
+  "v23652": {
+    "title": "Hinekuremono no Gakuen Seishun Monogatari ~Ore to Kanojo no Reversible~",
+    "alttitle": "捻くれモノの学園青春物語 ～俺と彼女の裏表～",
+    "developer": "Libido Soft"
+  },
+  "v23732": {
+    "title": "Pieces / Wataridori no Somnium",
+    "alttitle": "pieces/渡り鳥のソムニウム",
+    "developer": "Whirlpool"
+  },
+  "v23741": {
+    "title": "Nukige Mitai na Shima ni Sunderu Watashi wa Dou Surya Ii Desu ka? 2",
+    "alttitle": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？ 2",
+    "developer": "Qruppo"
+  },
+  "v24208": {
+    "title": "Christmas Tina -Utakata Toukei-",
+    "alttitle": "Christmas Tina ‐泡沫冬景‐",
+    "developer": "Nekoday"
+  },
+  "v2440": {
+    "title": "Babydoll",
+    "alttitle": "",
+    "developer": "LIBI"
+  },
+  "v24420": {
+    "title": "Iegami Nyoubou ~Nanashi Nekomata wa KamiTuber~",
+    "alttitle": "家神女房～名無し猫又は神Tuber～",
+    "developer": "Casket"
+  },
+  "v24471": {
+    "title": "Ero Imo Cyclone! ~Uzumaku Eroero wa Imouto o Chuushin ni Kyuusoku Kakudaichuu!~",
+    "alttitle": "エロいもサイクロン！ ～渦巻くエロエロは妹を中心に急速拡大中！～",
+    "developer": "milimili:AMUSE CRAFT EROTICA"
+  },
+  "v24725": {
+    "title": "Realive",
+    "alttitle": "リアライブ",
+    "developer": "Purple software"
+  },
+  "v24803": {
+    "title": "Tsuki no Kanata de Aimashou",
+    "alttitle": "月の彼方で逢いましょう",
+    "developer": "tone work's"
+  },
+  "v24872": {
+    "title": "Neko-nin exHeart 3",
+    "alttitle": "猫忍えくすはーと３",
+    "developer": "Whirlpool"
+  },
+  "v24987": {
+    "title": "Einstein Yori Ai o Komete",
+    "alttitle": "アインシュタインより愛を込めて",
+    "developer": "GLOVETY"
+  },
+  "v25137": {
+    "title": "Hikage Sabaiban",
+    "alttitle": "日陰サバイバン",
+    "developer": "Miyofu~Kai"
+  },
+  "v25366": {
+    "title": "Ren'ai, Karichaimashita",
+    "alttitle": "恋愛、借りちゃいました",
+    "developer": "ASa Project"
+  },
+  "v2540": {
+    "title": "Inaka de Shiyou! Tottori Hen -Boku to Imouto-tachi no Natsuyasumi-",
+    "alttitle": "田舎でシよう! 鳥取編 －ボクと妹たちの夏休み－",
+    "developer": "Clic-Clac"
+  },
+  "v2541": {
+    "title": "Inaka de Shiyou! 2: Hakata Hen ~Boku to Imouto-tachi no Hanayome Shuugyou~",
+    "alttitle": "田舎でシよう!2 博多編 ～ボクと妹たちの花嫁修業～",
+    "developer": "Clic-Clac"
+  },
+  "v2542": {
+    "title": "Inaka de Shiyou! Hokkaido Hen ~Boku to Imouto-tachi no Yume Nikki~",
+    "alttitle": "田舎でシよう！ 北海道編 ～ボクと妹たちの夢日記～",
+    "developer": "Clic-Clac"
+  },
+  "v25421": {
+    "title": "Ero Imo Typhoon! ~Mizu mo Shitataru Eroero Imouto-tachi to Yukemuri Onsen Burari Yokujou Ryokou!~",
+    "alttitle": "エロいもタイフーン！ ～水も滴るエロエロ妹達と湯けむり温泉ぶらり欲情旅行！～",
+    "developer": "milimili:AMUSE CRAFT EROTICA"
+  },
+  "v25673": {
+    "title": "Neko-nin exHeart 2 LOVE +PLUS",
+    "alttitle": "猫忍えくすはーと２ LOVE +PLUS",
+    "developer": "Whirlpool"
+  },
+  "v25676": {
+    "title": "Desruc Dolls",
+    "alttitle": "",
+    "developer": "Astral Autumn Games"
+  },
+  "v26001": {
+    "title": "Sen no Hatou, Tsukisome no Kouki -Hana Akari-",
+    "alttitle": "千の刃濤、桃花染の皇姫 -花あかり-",
+    "developer": "AUGUST"
+  },
+  "v26183": {
+    "title": "Little Sick Girls ~Osananajimi no Koibito~",
+    "alttitle": "Little Sick Girls ～幼馴染の恋人～",
+    "developer": "Lass Pixy"
+  },
+  "v26202": {
+    "title": "Traumend ~Etude~",
+    "alttitle": "トレイメント～Etude～",
+    "developer": "Traumend"
+  },
+  "v2622": {
+    "title": "Osananajimi wa Daitouryou: My girlfriend is the PRESIDENT.",
+    "alttitle": "幼なじみは大統領 My girlfriend is the PRESIDENT.",
+    "developer": "ALcot"
+  },
+  "v26242": {
+    "title": "Shiraha Kirameku Koi Shirabe",
+    "alttitle": "白刃きらめく恋しらべ",
+    "developer": "CRYSTALiA"
+  },
+  "v26307": {
+    "title": "Amakano 2",
+    "alttitle": "アマカノ２",
+    "developer": "Azarashi Soft"
+  },
+  "v26414": {
+    "title": "Café Stella to Shinigami no Chou",
+    "alttitle": "喫茶ステラと死神の蝶",
+    "developer": "Yuzusoft"
+  },
+  "v26418": {
+    "title": "Ren'ai, Karichaimashita - Emi & Hasumi Mini After Story",
+    "alttitle": "恋愛、借りちゃいました 絵未＆八純 ミニアフターストーリー",
+    "developer": "ASa Project"
+  },
+  "v26448": {
+    "title": "Genjitsu ga Mietekita node Shoujo o Aisuru no o Yamemashita.",
+    "alttitle": "現実が見えてきたので少女を愛するのを辞めました。",
+    "developer": "Kaeru Soft"
+  },
+  "v26463": {
+    "title": "Ayakashi Yuukaku ~Karakuri Jochuu no Mukashigatari~",
+    "alttitle": "あやかし遊郭 ～からくり女中の懐旧談～",
+    "developer": "Casket"
+  },
+  "v26485": {
+    "title": "Tsuki no Kanata de Aimashou: SweetSummerRainbow",
+    "alttitle": "月の彼方で逢いましょう SweetSummerRainbow",
+    "developer": "tone work's"
+  },
+  "v26560": {
+    "title": "Den'ei Shoujo Virtual Girl Lun",
+    "alttitle": "電影少女 Virtual Girl Lun",
+    "developer": "Banpresto Co., Ltd."
+  },
+  "v26581": {
+    "title": "Amairo Chocolata",
+    "alttitle": "あまいろショコラータ",
+    "developer": "Cabbage Soft"
+  },
+  "v26639": {
+    "title": "Kami-sama no You na Kimi e",
+    "alttitle": "神様のような君へ",
+    "developer": "CUBE"
+  },
+  "v26664": {
+    "title": "Sakura no Kumo * Scarlet no Koi",
+    "alttitle": "さくらの雲＊スカアレットの恋",
+    "developer": "Cabbage Soft"
+  },
+  "v26721": {
+    "title": "SaDistic BlooD",
+    "alttitle": "",
+    "developer": "Black Cyc"
+  },
+  "v26987": {
+    "title": "Hakuchuumu no Aojashin",
+    "alttitle": "白昼夢の青写真",
+    "developer": "Laplacian"
+  },
+  "v27": {
+    "title": "Separate Hearts",
+    "alttitle": "セパレイトハーツ",
+    "developer": "KID"
+  },
+  "v27236": {
+    "title": "Oshi no Love yori Koi no Love",
+    "alttitle": "推しのラブより恋のラブ",
+    "developer": "SukeraSomero"
+  },
+  "v27449": {
+    "title": "Hamidashi Creative",
+    "alttitle": "ハミダシクリエイティブ",
+    "developer": "Madosoft"
+  },
+  "v27841": {
+    "title": "Ayakashi Yuukaku ~Satori Oni no Seiten Kitan~",
+    "alttitle": "あやかし遊郭～さとり鬼の性転奇譚～",
+    "developer": "Casket"
+  },
+  "v28034": {
+    "title": "Ano Hi no Tabibito, Fureau Mirai",
+    "alttitle": "あの日の旅人、ふれあう未来",
+    "developer": "PULLTOP"
+  },
+  "v28283": {
+    "title": "Houkago Cinderella",
+    "alttitle": "放課後シンデレラ",
+    "developer": "HOOKSOFT"
+  },
+  "v28286": {
+    "title": "Kakenuke★Seishun Sparking!",
+    "alttitle": "かけぬけ★青春スパーキング！",
+    "developer": "SAGA PLANETS"
+  },
+  "v28537": {
+    "title": "Tsubaki to One Room -Kizuna Kirameku Koi Iroha SS-",
+    "alttitle": "椿とワンルーム -絆きらめく恋いろはSS-",
+    "developer": "CRYSTALiA"
+  },
+  "v28538": {
+    "title": "Shion to One Room -Kizuna Kirameku Koi Iroha SS-",
+    "alttitle": "しおんとワンルーム -絆きらめく恋いろはSS-",
+    "developer": "CRYSTALiA"
+  },
+  "v28634": {
+    "title": "DraPri Guu-ta-life",
+    "alttitle": "竜姫ぐーたらいふ",
+    "developer": "Whirlpool"
+  },
+  "v28666": {
+    "title": "Hokenshitsu no Sensei to Shabondama Chuudoku no Joshu",
+    "alttitle": "保健室のセンセーとシャボン玉中毒の助手",
+    "developer": "Citrus"
+  },
+  "v28683": {
+    "title": "SINce Memories: Hoshi no Sora no Shita de",
+    "alttitle": "シンスメモリーズ 星天の下で",
+    "developer": "MAGES."
+  },
+  "v28712": {
+    "title": "Akatsuki Yureru Koi Akari",
+    "alttitle": "紅月ゆれる恋あかり",
+    "developer": "CRYSTALiA"
+  },
+  "v28875": {
+    "title": "Saint Dorei Gakuen 2",
+    "alttitle": "聖奴隷学園2",
+    "developer": "Liquid"
+  },
+  "v28915": {
+    "title": "Dreamin' Her -Boku wa, Kanojo no Yume o Miru.-",
+    "alttitle": "Dreamin' Her -僕は、彼女の夢を見る。-",
+    "developer": "LIFE0"
+  },
+  "v29187": {
+    "title": "Kokoro no Katachi to Iro to Oto",
+    "alttitle": "ココロのカタチとイロとオト",
+    "developer": "HULOTTE ROI"
+  },
+  "v29246": {
+    "title": "Uchi no Aruji wa Youkai no Joushiki o Shiranai",
+    "alttitle": "うちの主は妖怪の常識を知らない",
+    "developer": "Azarashi Soft+1"
+  },
+  "v29443": {
+    "title": "Tsui no Stella",
+    "alttitle": "終のステラ",
+    "developer": "Key"
+  },
+  "v29662": {
+    "title": "Yukiiro Sign",
+    "alttitle": "ユキイロサイン",
+    "developer": "Wonder Fool"
+  },
+  "v29666": {
+    "title": "Umi to Yuki no Cyan Blue",
+    "alttitle": "海と雪のシアンブルー",
+    "developer": "CUBE"
+  },
+  "v29929": {
+    "title": "Conflict Girl",
+    "alttitle": "コンフリクトガール",
+    "developer": "Mirror Image"
+  },
+  "v3": {
+    "title": "Utawarerumono",
+    "alttitle": "うたわれるもの",
+    "developer": "Leaf"
+  },
+  "v30012": {
+    "title": "Fuyukara, Kururu.",
+    "alttitle": "ふゆから、くるる。",
+    "developer": "SILKY'S PLUS"
+  },
+  "v30228": {
+    "title": "Amairo Chocolata 2",
+    "alttitle": "あまいろショコラータ２",
+    "developer": "Cabbage Soft"
+  },
+  "v30238": {
+    "title": "Ren'ai x Royale - Nonoka & Renna & Yuna Mini After Story",
+    "alttitle": "恋愛×ロワイアル 乃々香＆蓮菜＆由奈 ミニアフターストーリー",
+    "developer": "ASa Project"
+  },
+  "v30239": {
+    "title": "Ren'ai x Royale - Mari & Shione & Ao Mini After Story",
+    "alttitle": "恋愛×ロワイアル まり＆汐音＆蒼 ミニアフターストーリー",
+    "developer": "ASa Project"
+  },
+  "v30359": {
+    "title": "Napoleon Shoujo",
+    "alttitle": "ナポレオン少女",
+    "developer": "moesoft"
+  },
+  "v30456": {
+    "title": "HajiLove -Making * Lovers-",
+    "alttitle": "ハジラブ -Making＊Lovers-",
+    "developer": "SMEE"
+  },
+  "v30649": {
+    "title": "DraPri Guu-ta-life 2",
+    "alttitle": "竜姫ぐーたらいふ 2",
+    "developer": "Whirlpool"
+  },
+  "v30727": {
+    "title": "Asagao wa Ai o Shiranai.",
+    "alttitle": "アサガオは夜を識らない。",
+    "developer": "MELLOW"
+  },
+  "v30835": {
+    "title": "Nemurenu Hitsuji to Kodoku na Ookami -A Tale of Love, and Cutthroat- Gaiden",
+    "alttitle": "眠れぬ羊と孤独な狼 -A Tale of Love, and Cutthroat- 外伝",
+    "developer": "CLOCKUP"
+  },
+  "v31002": {
+    "title": "Ore no Cupid ga Ponkotsu Sugite Kowa~i.",
+    "alttitle": "俺の恋天使がポンコツすぎてコワ～い。",
+    "developer": "Hulotte"
+  },
+  "v31136": {
+    "title": "Sousaku Kanojo no Ren'ai Koushiki",
+    "alttitle": "創作彼女の恋愛公式",
+    "developer": "Aino+Links"
+  },
+  "v31138": {
+    "title": "Oshi no Love yori Koi no Love ~Love or Die~",
+    "alttitle": "推しのラブより恋のラブ ～ラブ・オア・ダイ～",
+    "developer": "SukeraSomero"
+  },
+  "v31427": {
+    "title": "Ever Maiden ~Daraku no Sono no Otome-tachi~",
+    "alttitle": "エヴァーメイデン　～堕落の園の乙女たち～",
+    "developer": "Liar-soft"
+  },
+  "v31436": {
+    "title": "Einstein Yori Ai o Komete: Apollo Crisis",
+    "alttitle": "アインシュタインより愛を込めて APOLLOCRISIS",
+    "developer": "GLOVETY"
+  },
+  "v31700": {
+    "title": "Hoshi no Otome to Rikka no Shimai",
+    "alttitle": "星の乙女と六華の姉妹",
+    "developer": "ensemble"
+  },
+  "v31740": {
+    "title": "Uchi wa Mou, Enki Dekinai.",
+    "alttitle": "ウチはもう、延期できない。",
+    "developer": "Sonora"
+  },
+  "v32021": {
+    "title": "Kunado Kokuki",
+    "alttitle": "クナド国記",
+    "developer": "Purple software"
+  },
+  "v32274": {
+    "title": "ghostpia",
+    "alttitle": "",
+    "developer": "Chou Suidou"
+  },
+  "v3249": {
+    "title": "The Dandelion Girl",
+    "alttitle": "",
+    "developer": "/jp/ project"
+  },
+  "v32757": {
+    "title": "Unless Terminalia",
+    "alttitle": "アンレス・テルミナリア",
+    "developer": "Whirlpool"
+  },
+  "v32811": {
+    "title": "Futamata Ren'ai",
+    "alttitle": "フタマタ恋愛",
+    "developer": "ASa Project"
+  },
+  "v32868": {
+    "title": "Houkago Cinderella Mini Fandisk ~Anata to Kaeru Saigo no Gekoudou~",
+    "alttitle": "放課後シンデレラ ミニファンディスク ～あなたと帰る最後の下校道～",
+    "developer": "HOOKSOFT"
+  },
+  "v33": {
+    "title": "Kanon",
+    "alttitle": "",
+    "developer": "Key"
+  },
+  "v3309": {
+    "title": "Kanade",
+    "alttitle": "奏 ～カナデ～",
+    "developer": "Purple software"
+  },
+  "v33100": {
+    "title": "Hikage no Himari - sun in the shade",
+    "alttitle": "日陰の日葵 - sun in the shade",
+    "developer": "Shatou Sombrero"
+  },
+  "v33175": {
+    "title": "Jewelry Hearts Academia -We will wing wonder world-",
+    "alttitle": "ジュエリー・ハーツ・アカデミア -We will wing wonder world-",
+    "developer": "Cabbage Soft"
+  },
+  "v33348": {
+    "title": "Holy Undead ~Himote de Bocchi no Shirei Jutsushi ga, Seijo ni Tensei Shite Otomodachi o Fuyashimasu~",
+    "alttitle": "ホーリーアンデッド～非モテでぼっちの死霊術士が、聖女に転生してお友達を増やします～",
+    "developer": "Kinetic Novels"
+  },
+  "v334": {
+    "title": "Galzoo Island",
+    "alttitle": "GALZOOアイランド",
+    "developer": "Alice Soft"
+  },
+  "v33837": {
+    "title": "7th Divine ~Hakugin no Seijo to Shikkoku no Maou~",
+    "alttitle": "7th Divine ～白銀の聖女と漆黒の魔王～",
+    "developer": "CHAOS-R"
+  },
+  "v33969": {
+    "title": "Hokenshitsu no Sensei to Koakuma na Kaichou",
+    "alttitle": "保健室のセンセーと小悪魔な会長",
+    "developer": "Citrus"
+  },
+  "v34": {
+    "title": "planetarian ~Chiisana Hoshi no Yume~",
+    "alttitle": "planetarian ～ちいさなほしのゆめ～",
+    "developer": "Key"
+  },
+  "v34017": {
+    "title": "Seishounen Yakubutsu Mousou Satsujin Jiken",
+    "alttitle": "青少年薬物妄想殺人事件",
+    "developer": "OJsoftware"
+  },
+  "v34121": {
+    "title": "Hayasaki no Kuroyuri",
+    "alttitle": "早咲きのくろゆり",
+    "developer": "1000-REKA"
+  },
+  "v34151": {
+    "title": "Uso kara Hajimaru Koi no Natsu",
+    "alttitle": "嘘から始まる恋の夏",
+    "developer": "LYCORIS"
+  },
+  "v35899": {
+    "title": "Natsu no Owari",
+    "alttitle": "夏ノ終熄",
+    "developer": "CUBE"
+  },
+  "v36554": {
+    "title": "Sono Koi, Horyuu ni Tsuki,",
+    "alttitle": "その恋、保留につき、",
+    "developer": "Sono Koi, Horyuu ni Tsuki,"
+  },
+  "v36555": {
+    "title": "Sono Koi, Horyuu ni Tsuki, Garden Party",
+    "alttitle": "その恋、保留につき、ガーデンパーティー",
+    "developer": "Sono Koi, Horyuu ni Tsuki,"
+  },
+  "v36557": {
+    "title": "Sono Koi, Zantei ni Tsuki,",
+    "alttitle": "その恋、暫定につき、",
+    "developer": "Sono Koi, Horyuu ni Tsuki,"
+  },
+  "v36558": {
+    "title": "Sono Koi, Zantei ni Tsuki, Valentine Situation Voice Z",
+    "alttitle": "その恋、暫定につき、バレンタインシチュエーションボイスＺ",
+    "developer": "Sono Koi, Horyuu ni Tsuki,"
+  },
+  "v36615": {
+    "title": "Futamata Ren'ai - Rui & Miyako Mini After Story",
+    "alttitle": "フタマタ恋愛 瑠衣＆宮子ミニアフターストーリー",
+    "developer": "ASa Project"
+  },
+  "v36616": {
+    "title": "Futamata Ren'ai - Yua & Kirame Mini After Story",
+    "alttitle": "フタマタ恋愛 結愛＆煌ミニアフターストーリー",
+    "developer": "ASa Project"
+  },
+  "v36941": {
+    "title": "Owaranai Kisetsu no Mannaka de",
+    "alttitle": "終わらない季節の真ん中で",
+    "developer": "Lopt software"
+  },
+  "v37055": {
+    "title": "DraPri Guu-ta-life 3",
+    "alttitle": "竜姫ぐーたらいふ３",
+    "developer": "Whirlpool"
+  },
+  "v3770": {
+    "title": "Aiyoku no Eustia",
+    "alttitle": "穢翼のユースティア",
+    "developer": "AUGUST"
+  },
+  "v37808": {
+    "title": "Arcana Alchemia",
+    "alttitle": "アルカナ・アルケミア",
+    "developer": "Lump of Sugar"
+  },
+  "v38037": {
+    "title": "Haison Shoujo ~Ayashi Madohi no Kago no Sato~",
+    "alttitle": "廃村少女 ～妖し惑ひの籠の郷～",
+    "developer": "Escu:de"
+  },
+  "v38728": {
+    "title": "Libido Wife",
+    "alttitle": "りびどーわいふ",
+    "developer": "Nora Inu Soft"
+  },
+  "v3938": {
+    "title": "Tasogare no Sinsemilla",
+    "alttitle": "黄昏のシンセミア",
+    "developer": "Applique"
+  },
+  "v39973": {
+    "title": "Onna Kishi Celestine ~ Kon'yakusha ga Iru no ni Teki ni Shojo o Ubawarete Shimaimashita ~",
+    "alttitle": "女騎士セレスティーヌ～婚約者がいるのに敵に処女を奪われてしまいました～",
+    "developer": "CHAOS-R EXTREME"
+  },
+  "v4028": {
+    "title": "Koi to Senkyo to Chocolate",
+    "alttitle": "恋と選挙とチョコレート",
+    "developer": "Vridge Inc."
+  },
+  "v40520": {
+    "title": "Tenshi☆Souzou RE-BOOT!",
+    "alttitle": "天使☆騒々 RE-BOOT!",
+    "developer": "Yuzusoft"
+  },
+  "v41339": {
+    "title": "Amairo Chocolata 3",
+    "alttitle": "あまいろショコラータ 3",
+    "developer": "Cabbage Soft"
+  },
+  "v41412": {
+    "title": "Tsuki no Onna, Kawa no Tenshi, Kami Meku Toki.",
+    "alttitle": "月の女、河の天使、神めくとき。",
+    "developer": "Succulent"
+  },
+  "v41754": {
+    "title": "Ashita, Inochi ga Owaru to Shitara",
+    "alttitle": "あした、人生（いのち）が終わるとしたら",
+    "developer": "OverFlowers"
+  },
+  "v41815": {
+    "title": "Shoujo☆Kageki Revue Starlight Butai Souzougeki Harukanaru El Dorado",
+    "alttitle": "少女☆歌劇 レヴュースタァライト　舞台奏像劇　遥かなるエルドラド",
+    "developer": "Frontwing Co., Ltd."
+  },
+  "v4189": {
+    "title": "Tenshi no Nichiyoubi “ef - a fairy tale of the two.” Pleasurable Box.",
+    "alttitle": "天使の日曜日 “ef - a fairy tale of the two.” Pleasurable Box.",
+    "developer": "minori"
+  },
+  "v423": {
+    "title": "Ashita no Kimi to Au Tame ni",
+    "alttitle": "明日の君と逢うために",
+    "developer": "Purple software"
+  },
+  "v43312": {
+    "title": "Otome no Ken to Himegoto Concerto",
+    "alttitle": "乙女の剣と秘めごとコンチェルト",
+    "developer": "ensemble"
+  },
+  "v44106": {
+    "title": "Garudoma -Joshiryou no Kanrinin-",
+    "alttitle": "ガルドマ -女子寮の管理人-",
+    "developer": "Azarashi Soft+1"
+  },
+  "v4414": {
+    "title": "Saint Dorei Gakuen",
+    "alttitle": "聖奴隷学園",
+    "developer": "Liquid"
+  },
+  "v44249": {
+    "title": "Sono Koi, Shuuen ni Tsuki.",
+    "alttitle": "その恋、終焉につき。",
+    "developer": "Sono Koi, Horyuu ni Tsuki,"
+  },
+  "v4429": {
+    "title": "11eyes -Resona Forma-",
+    "alttitle": "",
+    "developer": "Lass"
+  },
+  "v45381": {
+    "title": "Neko-nin exHeart SPIN!",
+    "alttitle": "猫忍えくすはーとSPIN!",
+    "developer": "Whirlpool"
+  },
+  "v46543": {
+    "title": "everlasting flowers",
+    "alttitle": "",
+    "developer": "sprite"
+  },
+  "v46553": {
+    "title": "SHINJUKU SOUMEI",
+    "alttitle": "新宿葬命",
+    "developer": "Nekoday"
+  },
+  "v47007": {
+    "title": "Kamitsubaki Shi Kensetsu Chuu. REGENERATE",
+    "alttitle": "神椿市建設中。REGENERATE",
+    "developer": "orange inc."
+  },
+  "v4707": {
+    "title": "Soukou Akki Muramasa: Janen Hen",
+    "alttitle": "装甲悪鬼村正 邪念編",
+    "developer": "NITRO PLUS"
+  },
+  "v47175": {
+    "title": "Select Oblige",
+    "alttitle": "セレクトオブリージュ",
+    "developer": "Madosoft"
+  },
+  "v47549": {
+    "title": "Garudoma -Joshiryou no Kanrinin- After",
+    "alttitle": "ガルドマ-女子寮の管理人-After",
+    "developer": "Azarashi Soft+1"
+  },
+  "v47880": {
+    "title": "Setsuna ni Kakeru Koi Hanabi",
+    "alttitle": "刹那にかける恋はなび",
+    "developer": "CRYSTALiA"
+  },
+  "v47937": {
+    "title": "anemoi",
+    "alttitle": "",
+    "developer": "Key"
+  },
+  "v47955": {
+    "title": "Kagura Souseiki -Kuon-",
+    "alttitle": "神楽創世記-久遠-",
+    "developer": "Debo no Su Seisakusho"
+  },
+  "v49567": {
+    "title": "Hyakusen no Jou ni Kawatareshi Toki",
+    "alttitle": "百千の定にかわたれし剋",
+    "developer": "Eushully"
+  },
+  "v49795": {
+    "title": "Sono Koi, Shuuen ni Tsuki. Valentine Situation Voice X",
+    "alttitle": "その恋、終焉につき。バレンタインシチュエーションボイスX",
+    "developer": "Sono Koi, Horyuu ni Tsuki,"
+  },
+  "v5000": {
+    "title": "Root Double -Before Crime * After Days-",
+    "alttitle": "ルートダブル -Before Crime * After Days-",
+    "developer": "Regista"
+  },
+  "v50076": {
+    "title": "Kao no nai Tsuki -Matsuyoi no Soutsubaki-",
+    "alttitle": "顔のない月-待宵の双椿-",
+    "developer": "ROOT"
+  },
+  "v50081": {
+    "title": "Tanetsumi no Uta",
+    "alttitle": "たねつみの歌",
+    "developer": "iMel Inc."
+  },
+  "v50153": {
+    "title": "Secret Love (Kari)",
+    "alttitle": "シークレットラブ（仮）",
+    "developer": "HOOKSOFT"
+  },
+  "v50416": {
+    "title": "Jewelry Nights Arcadia -The ends of the world-",
+    "alttitle": "ジュエリー・ナイツ・アルカディア -The ends of the world-",
+    "developer": "Cabbage Soft"
+  },
+  "v51138": {
+    "title": "A Tithe in Blood",
+    "alttitle": "",
+    "developer": "Studio Élan"
+  },
+  "v51298": {
+    "title": "Nagaruboshi -a wish star-",
+    "alttitle": "流る星 -a wish star-",
+    "developer": "NANACAN"
+  },
+  "v51465": {
+    "title": "Saint Dorei Gakuen 3",
+    "alttitle": "聖奴隷学園3",
+    "developer": "Liquid"
+  },
+  "v515": {
+    "title": "Cartagra ~Tsuki Kurui no Yamai~",
+    "alttitle": "カルタグラ～ツキ狂イノ病～",
+    "developer": "Innocent Grey"
+  },
+  "v51725": {
+    "title": "Muku o Saku",
+    "alttitle": "無垢を裂く",
+    "developer": "Kaichi Touru"
+  },
+  "v51922": {
+    "title": "Lip lipples",
+    "alttitle": "リップリップルズ",
+    "developer": "Purple software"
+  },
+  "v51923": {
+    "title": "MOON GHOST",
+    "alttitle": "ムーン・ゴースト",
+    "developer": "Purple software"
+  },
+  "v52": {
+    "title": "Tokoyo no Hoshizora",
+    "alttitle": "常世の星空",
+    "developer": "Team Extra"
+  },
+  "v52538": {
+    "title": "Gensei Kenki Sacred Arch",
+    "alttitle": "幻聖剣姫セイクリッドアーク",
+    "developer": "Triangle"
+  },
+  "v52702": {
+    "title": "Ren'ai, Hajimemashite",
+    "alttitle": "恋愛、はじめまして",
+    "developer": "ASa Project"
+  },
+  "v52779": {
+    "title": "Ano Hi no Kimi o Furimukasete.",
+    "alttitle": "あの日の君を振り向かせて。",
+    "developer": "Tily"
+  },
+  "v52858": {
+    "title": "Tensei Maou-sama wa Yuusha ni Katenai!",
+    "alttitle": "転性魔王さまは勇者に勝てない！",
+    "developer": "KUMANOMI SOFTWARE"
+  },
+  "v52881": {
+    "title": "11eyes -Utsuro naru Kyoukai-",
+    "alttitle": "11eyes－虚ろなる境界－",
+    "developer": "Lass"
+  },
+  "v5295": {
+    "title": "Imouto Paradise! ~Onii-chan to Gonin no Imouto no Ecchi Shimakuri na Mainichi~",
+    "alttitle": "妹ぱらだいす！～お兄ちゃんと5人の妹のエッチしまくりな毎日～",
+    "developer": "MOONSTONE Cherry"
+  },
+  "v53": {
+    "title": "Otoko Dogeza Jigoku",
+    "alttitle": "男土下座地獄",
+    "developer": "Hanpamania-Soft"
+  },
+  "v53322": {
+    "title": "Do As ~Muraosa no Iinari~",
+    "alttitle": "ドゥアズ ～ムラオサノ言いなり～",
+    "developer": "GIRL'S SOFTWARE"
+  },
+  "v53385": {
+    "title": "Neko-nin exHeart SPIN! LOVE+PLUS",
+    "alttitle": "猫忍えくすはーとSPIN! LOVE+PLUS",
+    "developer": "Whirlpool"
+  },
+  "v53485": {
+    "title": "Haison Shoujo Gaiden -Kyouraku Mugen-",
+    "alttitle": "廃村少女 外伝 ～嬌絡夢現～",
+    "developer": "Escu:de"
+  },
+  "v53486": {
+    "title": "Haison Shoujo [Ni] ~Kageri Sasou Hime no Hako~",
+    "alttitle": "廃村少女［弐］ ～陰り誘う秘姫の匣～",
+    "developer": "Escu:de"
+  },
+  "v53590": {
+    "title": "Hamidashi Creative Re:Re:call",
+    "alttitle": "ハミダシクリエイティブRe:Re:call",
+    "developer": "Madosoft"
+  },
+  "v5433": {
+    "title": "CURE GIRL",
+    "alttitle": "",
+    "developer": "Noesis"
+  },
+  "v54502": {
+    "title": "Jiraikei Mahou Shoujo Sakura",
+    "alttitle": "地雷系魔法少女サクラ",
+    "developer": "iMel Inc."
+  },
+  "v54607": {
+    "title": "Oniichan Continue!",
+    "alttitle": "おにいちゃんコンティニュー！",
+    "developer": "Panmimi Soft"
+  },
+  "v54776": {
+    "title": "Surechigau Kyoudai no Kowareru Rinrikan",
+    "alttitle": "すれ違う兄妹の壊れる倫理観",
+    "developer": "CloverGAME"
+  },
+  "v548": {
+    "title": "Dies irae ~Acta est Fabula~",
+    "alttitle": "",
+    "developer": "light"
+  },
+  "v54914": {
+    "title": "Paofu Aiqing Gushi",
+    "alttitle": "泡芙爱情故事",
+    "developer": "Juzi Ban"
+  },
+  "v55281": {
+    "title": "Yadorishi Otome no Chikai to Mahou",
+    "alttitle": "宿りし乙女の誓いと魔法",
+    "developer": "ensemble"
+  },
+  "v55370": {
+    "title": "Kamisama choose! Sensei Onna no Ko Niatteru Yo!",
+    "alttitle": "神様ちゅ～ず！ センセー女の子似合ってるよっ！",
+    "developer": "KUMANOMI SOFTWARE"
+  },
+  "v55892": {
+    "title": "Katanegai",
+    "alttitle": "カタネガイ",
+    "developer": "integrull"
+  },
+  "v562": {
+    "title": "Sakura no Uta -Sakura no Mori no Ue o Mau-",
+    "alttitle": "サクラノ詩－櫻の森の上を舞う－",
+    "developer": "Makura"
+  },
+  "v56650": {
+    "title": "LimeLight Lemonade Jam",
+    "alttitle": "ライムライト・レモネードジャム",
+    "developer": "Yuzusoft"
+  },
+  "v5690": {
+    "title": "Memories Off: Yubikiri no Kioku",
+    "alttitle": "メモリーズオフ ゆびきりの記憶",
+    "developer": "KID"
+  },
+  "v57107": {
+    "title": "Ren'ai, Hajimemashite - Mini Fandisc - Summer Vacation",
+    "alttitle": "恋愛、はじめまして ミニファンディスク サマーバケーション",
+    "developer": "ASa Project"
+  },
+  "v57252": {
+    "title": "Nandome ka no Hajimemashite",
+    "alttitle": "何度目かのはじめまして",
+    "developer": "Purple software"
+  },
+  "v5834": {
+    "title": "Irotoridori no Sekai",
+    "alttitle": "いろとりどりのセカイ",
+    "developer": "FAVORITE"
+  },
+  "v59027": {
+    "title": "Yarinaoshi Crank-In",
+    "alttitle": "やりなおしクランクイン",
+    "developer": "CloverGAME"
+  },
+  "v59406": {
+    "title": "Tayutama Zero",
+    "alttitle": "タユタマ零",
+    "developer": "Lump of Sugar"
+  },
+  "v59409": {
+    "title": "Haison Shoujo Bangai ~Kagome Shuui~",
+    "alttitle": "廃村少女 番外 ～籠愛拾遺～",
+    "developer": "Escu:de"
+  },
+  "v60663": {
+    "title": "Dimension Totsu Lovers!!",
+    "alttitle": "ディメンション凸ラバース！！",
+    "developer": "CRYSTALiA"
+  },
+  "v61195": {
+    "title": "Hime to En'yoku no Imperium",
+    "alttitle": "姫と艶欲のインペリウム",
+    "developer": "Escu:de"
+  },
+  "v62138": {
+    "title": "Lingyuan ~Hua Mi Jie Zhou, Yuan Ying Jiao Zhi~",
+    "alttitle": "靈緣 ～化謎解咒，緣影交織～",
+    "developer": "MONRA"
+  },
+  "v6357": {
+    "title": "Sansha Mendan ~Rensa Suru Chijoku Choukyou no Gakuen~",
+    "alttitle": "三射面談～連鎖する恥辱・調教の学園～",
+    "developer": "BISHOP"
+  },
+  "v6716": {
+    "title": "Natsuyuki ~summer snow~",
+    "alttitle": "夏雪 ～summer snow～",
+    "developer": "Silver Bullet"
+  },
+  "v683": {
+    "title": "Parfait ~Chocolat Second Brew~",
+    "alttitle": "パルフェ ～ショコラ second brew～",
+    "developer": "GIGA"
+  },
+  "v6852": {
+    "title": "Ao no Ballade ~Ballade de azure.~",
+    "alttitle": "碧のバラード ～Ballade de azure.～",
+    "developer": "GAIA"
+  },
+  "v7023": {
+    "title": "Nanatsu no Fushigi no Owaru Toki",
+    "alttitle": "七つのふしぎの終わるとき",
+    "developer": "etude"
+  },
+  "v7302": {
+    "title": "Hatsuyuki Sakura",
+    "alttitle": "はつゆきさくら",
+    "developer": "SAGA PLANETS"
+  },
+  "v751": {
+    "title": "Rewrite",
+    "alttitle": "",
+    "developer": "Key"
+  },
+  "v7525": {
+    "title": "Toaru Kanojo no Netorare Kiroku ~Toshiue Osananajimi ga Hentai Kyoushi no Bitch Tsuma ni Naru Made~",
+    "alttitle": "とある彼女の寝取られ記録～年上幼馴染が変態教師のビッチ妻になるまで～",
+    "developer": "Miel"
+  },
+  "v76": {
+    "title": "Eien no Aselia Expansion -The Spirit of Eternity Sword-",
+    "alttitle": "永遠のアセリア Expansion —The Spirit of Eternity Sword—",
+    "developer": "Xuse"
+  },
+  "v7627": {
+    "title": "JK to Eroriman ~Junjou Meikko JK o Loveho ni Tsurekonde Yaritai Houdai~",
+    "alttitle": "JKとエロリーマン～純情姪っ子JKをラブホに連れ込んでヤリたい放題～",
+    "developer": "Blue Gale Light"
+  },
+  "v7723": {
+    "title": "Grisaia no Meikyuu -LE LABYRINTHE DE LA GRISAIA-",
+    "alttitle": "グリザイアの迷宮 -LE LABYRINTHE DE LA GRISAIA-",
+    "developer": "Frontwing Co., Ltd."
+  },
+  "v777": {
+    "title": "Mahoutsukai no Yoru",
+    "alttitle": "魔法使いの夜",
+    "developer": "TYPE-MOON"
+  },
+  "v7771": {
+    "title": "WHITE ALBUM2",
+    "alttitle": "",
+    "developer": "Leaf"
+  },
+  "v780": {
+    "title": "Dokodemo Sukishite Itsudemo Sukishite",
+    "alttitle": "どこでもすきしていつでもすきして",
+    "developer": "C:drive."
+  },
+  "v7957": {
+    "title": "Shoujo no Michikusa ~Ura Comiket Hen~",
+    "alttitle": "少女の道草～裏コミケ編～",
+    "developer": "Sage"
+  },
+  "v8020": {
+    "title": "Rewrite Harvest festa!",
+    "alttitle": "",
+    "developer": "Key"
+  },
+  "v8158": {
+    "title": "Daitoshokan no Hitsujikai",
+    "alttitle": "大図書館の羊飼い",
+    "developer": "AUGUST"
+  },
+  "v8213": {
+    "title": "DRACU-RIOT!",
+    "alttitle": "",
+    "developer": "Yuzusoft"
+  },
+  "v8279": {
+    "title": "Saimin Nikki",
+    "alttitle": "催眠日記",
+    "developer": "ORCSOFT"
+  },
+  "v8322": {
+    "title": "Furifure 2",
+    "alttitle": "フリフレ2",
+    "developer": "Noesis"
+  },
+  "v834": {
+    "title": "5 -Five-",
+    "alttitle": "5 -ファイブ-",
+    "developer": "RAM"
+  },
+  "v8436": {
+    "title": "Dare ga Koroshita Komadori o",
+    "alttitle": "誰が殺したコマドリを",
+    "developer": "Smile Senki"
+  },
+  "v887": {
+    "title": "Tsuma Shibori",
+    "alttitle": "妻しぼり",
+    "developer": "Alice Soft"
+  }
+}
